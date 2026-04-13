@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Ibtisam Ariz — Enterprise IT Professional</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ══ CUSTOM CURSOR ══ -->
+  <div id="cursor">
+    <div id="cursor-dot"></div>
+    <div id="cursor-ring"></div>
+  </div>
+
+  <!-- ══ ANIMATED GRID BACKGROUND ══ -->
+  <div class="grid-bg"></div>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════════════════ -->
+  <nav>
+    <div class="nav-logo">MIA<span>.</span>dev</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certs">Certs</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#roadmap">Roadmap</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-tag">Open to Opportunities · Melbourne, AU 🇦🇺</div>
+
+      <h1>
+        <span class="glitch" data-text="Muhammad">Muhammad</span><br>
+        <span class="glitch" data-text="Ibtisam">Ibtisam</span>
+        <span class="accent glitch" data-text="Ariz">Ariz</span>
+      </h1>
+
+      <div class="hero-title-sub">
+        <span class="hi">Senior Application Support Engineer</span>
+        <span class="pipe">|</span>
+        <span>Application Analyst</span>
+        <span class="pipe">|</span>
+        <span>Cloud &amp; Platform Specialist</span>
+      </div>
+
+      <p class="hero-sub">
+        5+ years delivering <strong>Level 2/3 enterprise support</strong> across SaaS platforms,
+        cloud environments, and regulated industries. Specialised in
+        <strong>SharePoint, Power Platform, Salesforce, Okta, and SQL-driven diagnostics</strong>
+        — with a clear trajectory toward technology leadership.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#experience" class="btn btn-primary">View Experience ↓</a>
+        <a href="#contact"    class="btn btn-secondary">Get in Touch</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Years in IT</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">L2/3</span>
+          <span class="stat-label">SEV-1 / SEV-2</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">4</span>
+          <span class="stat-label">Organisations</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">AWS+AZ</span>
+          <span class="stat-label">Certified</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Terminal widget (hidden on smaller screens) -->
+    <div class="hero-terminal">
+      <div class="term-bar">
+        <div class="term-dot r"></div>
+        <div class="term-dot y"></div>
+        <div class="term-dot g"></div>
+        <div class="term-title">ibtisam@MIA ~ zsh</div>
+      </div>
+      <div class="term-body">
+        <span class="term-line"><span class="term-prompt">❯ </span><span style="color:var(--text)">whoami</span></span>
+        <span class="term-line term-out hi">Muhammad Ibtisam Ariz</span>
+        <span class="term-line">&nbsp;</span>
+        <span class="term-line"><span class="term-prompt">❯ </span><span style="color:var(--text)">cat current_role.txt</span></span>
+        <span class="term-line term-out">Sr. Application Support Engineer</span>
+        <span class="term-line term-out">@ Xplor Technologies · Apr 2025–Now</span>
+        <span class="term-line">&nbsp;</span>
+        <span class="term-line"><span class="term-prompt">❯ </span><span style="color:var(--text)">ls ./certifications/</span></span>
+        <span class="term-line term-out hi">AWS-SAA  AZ-900  Nintex-x2  SQL</span>
+        <span class="term-line term-out">MS-GenAI  PL-900(wip)  Claude-101 ✓</span>
+        <span class="term-line">&nbsp;</span>
+        <span class="term-line"><span class="term-prompt">❯ </span><span style="color:var(--text)">echo $LONG_TERM_GOAL</span></span>
+        <span class="term-line term-out g">→ Chief Technology Officer</span>
+        <span class="term-line">&nbsp;</span>
+        <span class="term-line"><span class="term-prompt">❯ </span><span class="cursor-blink"></span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════════════════════ -->
+  <section id="about">
+    <div class="section-wrap">
+      <div class="section-label">01 / About</div>
+      <h2>Who I <em>Am</em></h2>
+
+      <div class="about-grid">
+
+        <!-- Bio text -->
+        <div class="about-text fade-in">
+          <p>I'm a Melbourne-based IT professional with <strong>5+ years of hands-on experience</strong> delivering Level 2/3 support for enterprise applications across SaaS, cloud, and regulated government environments. My work spans frontend diagnostics, backend SQL investigation, API inspection, and identity &amp; access management.</p>
+          <p>I've supported <strong>Fortune 500 companies globally</strong> at Nintex, education clients across Australia at Xplor Technologies, COVID-19 critical government systems at the Department of Health, and telecommunications infrastructure at StormFiber.</p>
+          <p>My toolkit spans <strong>Power Platform, SharePoint Online, Salesforce, Okta, Azure DevOps, SQL, REST APIs, Prometheus/Grafana, and CI/CD fundamentals</strong> — giving me a full-stack view of how enterprise technology operates end-to-end.</p>
+          <p>I hold a <strong>Master of IT (Computer Networks)</strong> from La Trobe University and am actively expanding into AI architecture through Anthropic's certification pathway.</p>
+
+          <div class="vision-card">
+            <h4>🚀 Long-Term Vision</h4>
+            <p>To grow into a <strong>Chief Technology Officer</strong> role — leading engineering culture, shaping digital transformation strategy, and bridging deep technical execution with business leadership. I'm building this future deliberately through continuous upskilling, project ownership, and leadership exposure at every stage.</p>
+          </div>
+        </div>
+
+        <!-- Skills cloud -->
+        <div class="fade-in" style="transition-delay: 0.15s">
+
+          <div class="skills-section-title">Support &amp; Troubleshooting</div>
+          <div class="skills-cloud">
+            <span class="skill-tag">SEV-1 / SEV-2 Response</span>
+            <span class="skill-tag">Root Cause Analysis</span>
+            <span class="skill-tag">SLA Ownership</span>
+            <span class="skill-tag">JIRA &amp; Confluence</span>
+            <span class="skill-tag">Cross-functional Escalation</span>
+          </div>
+
+          <div class="skills-section-title">Cloud &amp; Platforms</div>
+          <div class="skills-cloud">
+            <span class="skill-tag">SharePoint Online / On-prem</span>
+            <span class="skill-tag">Power Apps</span>
+            <span class="skill-tag">Power Automate</span>
+            <span class="skill-tag">Salesforce / ServiceNow</span>
+            <span class="skill-tag">MS 365 / Intune</span>
+            <span class="skill-tag">Linux / UNIX</span>
+            <span class="skill-tag">TCP/IP · DNS · Routing</span>
+            <span class="skill-tag">SaaS Architecture</span>
+          </div>
+
+          <div class="skills-section-title">Data &amp; Observability</div>
+          <div class="skills-cloud">
+            <span class="skill-tag">Advanced SQL</span>
+            <span class="skill-tag">REST API Inspection</span>
+            <span class="skill-tag">Log Analysis</span>
+            <span class="skill-tag">Azure Monitor</span>
+            <span class="skill-tag">Okta System Logs</span>
+            <span class="skill-tag">Prometheus / Grafana</span>
+            <span class="skill-tag">PowerBI / Tableau</span>
+            <span class="skill-tag">CloudWatch</span>
+          </div>
+
+          <div class="skills-section-title">Identity &amp; Automation</div>
+          <div class="skills-cloud">
+            <span class="skill-tag">Entra ID / Azure AD</span>
+            <span class="skill-tag">Okta · Ping Identity</span>
+            <span class="skill-tag">OAuth / MFA / RBAC</span>
+            <span class="skill-tag">ITIL Framework</span>
+            <span class="skill-tag">GitHub Actions (CI/CD)</span>
+            <span class="skill-tag">Terraform (labs)</span>
+            <span class="skill-tag green">Claude AI</span>
+            <span class="skill-tag green">Anthropic API</span>
+            <span class="skill-tag">Java · Python · HTML</span>
+            <span class="skill-tag">PowerScript</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       EXPERIENCE
+  ══════════════════════════════════════════════════════ -->
+  <section id="experience">
+    <div class="section-wrap">
+      <div class="section-label">02 / Experience</div>
+      <h2>Work <em>History</em></h2>
+      <div class="exp-list">
+
+        <!-- ── Xplor Technologies ── -->
+        <div class="exp-item" onclick="toggleExp(this)">
+          <div class="exp-header">
+            <div class="exp-logo">XPL<br>OR</div>
+            <div class="exp-meta">
+              <div class="exp-role">Senior Application Support Engineer</div>
+              <div class="exp-company">Xplor Technologies</div>
+              <div class="exp-dates">Apr 2025 — Present · Melbourne, AU</div>
+            </div>
+            <div class="exp-toggle">+</div>
+          </div>
+          <div class="exp-body">
+            <div class="exp-body-inner">
+              <div class="exp-category">Core Support</div>
+              <ul>
+                <li>Provide L2/L3 support for two enterprise-grade Building Management SaaS platforms serving education clients across Australia.</li>
+                <li>Perform sandbox testing to identify new bugs and GUI-level platform issues, then escalate through change management after investigating PHP Laravel and Elixir/Erlang codebases.</li>
+              </ul>
+              <div class="exp-category">Backend &amp; Data</div>
+              <ul>
+                <li>Author SQL queries to identify data discrepancies between frontend and backend, and execute APIs to push data in the correct format for resolution.</li>
+                <li>Investigate Amazon S3 bucket configurations and document storage issues to resolve data access and integrity incidents.</li>
+                <li>Generate custom reports via SQL and Tableplus to deliver data-driven insights supporting business decisions.</li>
+              </ul>
+              <div class="exp-category">Collaboration &amp; Documentation</div>
+              <ul>
+                <li>Conduct daily stand-ups and technical syncs with BMS engineering teams to analyse escalated issues and develop resolution strategies.</li>
+                <li>Author end-to-end Confluence guides to document incident resolutions, improving team knowledge and future resolution efficiency.</li>
+                <li>Manage data migration troubleshooting, ensuring seamless delivery during client onboarding transitions.</li>
+              </ul>
+              <div class="exp-category">Identity &amp; Access</div>
+              <ul>
+                <li>Administer RBAC within the BMS platform, managing user provisioning for educators, parents, and service administrators with MFA and OAuth enforcement.</li>
+              </ul>
+              <div class="exp-tags">
+                <span class="exp-tag">SQL</span>
+                <span class="exp-tag">REST API</span>
+                <span class="exp-tag">PHP Laravel</span>
+                <span class="exp-tag">Elixir/Erlang</span>
+                <span class="exp-tag">Amazon S3</span>
+                <span class="exp-tag">Confluence</span>
+                <span class="exp-tag">JIRA</span>
+                <span class="exp-tag">RBAC</span>
+                <span class="exp-tag">OAuth / MFA</span>
+                <span class="exp-tag">Tableplus</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Nintex ── -->
+        <div class="exp-item" onclick="toggleExp(this)">
+          <div class="exp-header">
+            <div class="exp-logo">NIN<br>TEX</div>
+            <div class="exp-meta">
+              <div class="exp-role">Customer Support Engineer</div>
+              <div class="exp-company">Nintex</div>
+              <div class="exp-dates">Nov 2021 — Mar 2025 · Melbourne, AU</div>
+            </div>
+            <div class="exp-toggle">+</div>
+          </div>
+          <div class="exp-body">
+            <div class="exp-body-inner">
+              <div class="exp-category">Enterprise Platform Support</div>
+              <ul>
+                <li>Provided L1/L2 support across four Nintex platforms — Nintex O365, Nintex SharePoint, Nintex Automation Cloud, and Nintex Automation (K2) — for enterprise clients including Fortune 500 companies globally.</li>
+                <li>Analysed, troubleshot, and designed workflow actions and logic for clients; investigated errors through browser logs, Azure DevOps, AWS services, and SharePoint ULS logs.</li>
+              </ul>
+              <div class="exp-category">Backend &amp; Development</div>
+              <ul>
+                <li>Understood code behind workflow logic, created and modified rules and formation configurations, and developed custom JavaScript to support client solutions.</li>
+                <li>Built use-cases to validate workflow logic and provided exported workflow copies to business stakeholders to support decision-making.</li>
+              </ul>
+              <div class="exp-category">Stakeholder &amp; Agile</div>
+              <ul>
+                <li>Forwarded reproducible issues to engineers, resolved migration challenges, and supported client onboarding alongside solution engineers and account managers.</li>
+                <li>Participated in daily standups and engineering meetings to provide visibility on ongoing platform issues and resolution status.</li>
+                <li>Created Salesforce Knowledge Base articles to document issues end-to-end, supporting technical teams with reusable resolution content.</li>
+              </ul>
+              <div class="exp-category">Identity &amp; Access</div>
+              <ul>
+                <li>Administered IAM, user provisioning, and OAuth/MFA authentication using Okta and Ping Identity.</li>
+              </ul>
+              <div class="exp-tags">
+                <span class="exp-tag">SharePoint Online</span>
+                <span class="exp-tag">Nintex O365</span>
+                <span class="exp-tag">Nintex K2</span>
+                <span class="exp-tag">Azure DevOps</span>
+                <span class="exp-tag">AWS</span>
+                <span class="exp-tag">Okta</span>
+                <span class="exp-tag">Ping Identity</span>
+                <span class="exp-tag">JavaScript</span>
+                <span class="exp-tag">Salesforce</span>
+                <span class="exp-tag">ULS Logs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Department of Health ── -->
+        <div class="exp-item" onclick="toggleExp(this)">
+          <div class="exp-header">
+            <div class="exp-logo">DOH<br>AU</div>
+            <div class="exp-meta">
+              <div class="exp-role">Application Support Engineer</div>
+              <div class="exp-company">Department of Health Australia</div>
+              <div class="exp-dates">Apr 2021 — Sep 2021</div>
+            </div>
+            <div class="exp-toggle">+</div>
+          </div>
+          <div class="exp-body">
+            <div class="exp-body-inner">
+              <ul>
+                <li>Supported mission-critical government systems used during the COVID-19 response, requiring high availability, reliability, and strict operational controls.</li>
+                <li>Supported Australian citizens by validating submitted data and resolving backend issues, improving accuracy and user experience across government digital services.</li>
+                <li>Investigated and resolved complex production incidents by analysing logs, application behaviour, and workflows across Power Platform and SharePoint environments.</li>
+                <li>Operated within stringent government compliance, change management, and incident response frameworks ensuring safe, controlled, and auditable system updates.</li>
+              </ul>
+              <div class="exp-tags">
+                <span class="exp-tag">Power Platform</span>
+                <span class="exp-tag">SharePoint</span>
+                <span class="exp-tag">Gov Compliance</span>
+                <span class="exp-tag">Change Mgmt</span>
+                <span class="exp-tag">Incident Response</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── StormFiber ── -->
+        <div class="exp-item" onclick="toggleExp(this)">
+          <div class="exp-header">
+            <div class="exp-logo">STM<br>FBR</div>
+            <div class="exp-meta">
+              <div class="exp-role">Technical Support Engineer</div>
+              <div class="exp-company">StormFiber</div>
+              <div class="exp-dates">Aug 2016 — Aug 2017</div>
+            </div>
+            <div class="exp-toggle">+</div>
+          </div>
+          <div class="exp-body">
+            <div class="exp-body-inner">
+              <ul>
+                <li>Provided technical support for Fiber-to-the-Home (FTTH) internet services, troubleshooting connectivity issues and ensuring timely service restoration.</li>
+                <li>Diagnosed and resolved network-related issues including connectivity loss, slow speeds, and intermittent disruptions using TCP/IP and routing fundamentals.</li>
+                <li>Performed remote troubleshooting, guiding customers through step-by-step resolutions to improve first-call resolution rates and customer satisfaction.</li>
+                <li>Monitored network performance and escalated complex infrastructure-level issues to field engineers and network operations teams.</li>
+                <li>Maintained accurate incident logs and SLA documentation ensuring proper tracking, communication, and escalation adherence.</li>
+              </ul>
+              <div class="exp-tags">
+                <span class="exp-tag">TCP/IP</span>
+                <span class="exp-tag">DNS</span>
+                <span class="exp-tag">FTTH</span>
+                <span class="exp-tag">Network Monitoring</span>
+                <span class="exp-tag">SLA Management</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.exp-list -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       CERTIFICATIONS
+  ══════════════════════════════════════════════════════ -->
+  <section id="certs">
+    <div class="section-wrap">
+      <div class="section-label">03 / Certifications</div>
+      <h2>Credentials &amp; <em>Learning</em></h2>
+      <div class="certs-grid">
+
+        <div class="cert-card fade-in">
+          <span class="cert-icon">☁️</span>
+          <div class="cert-name">AWS Certified Solutions Architect — Associate</div>
+          <div class="cert-issuer">Amazon Web Services</div>
+          <span class="cert-badge active">✓ CERTIFIED</span>
+        </div>
+
+        <div class="cert-card fade-in" style="transition-delay: 0.08s">
+          <span class="cert-icon">🔷</span>
+          <div class="cert-name">Microsoft Certified: Azure Fundamentals AZ-900</div>
+          <div class="cert-issuer">Microsoft</div>
+          <span class="cert-badge active">✓ CERTIFIED</span>
+        </div>
+
+        <div class="cert-card fade-in" style="transition-delay: 0.12s">
+          <span class="cert-icon">🗄️</span>
+          <div class="cert-name">Microsoft Certified: SQL Server 2012/2014</div>
+          <div class="cert-issuer">Microsoft</div>
+          <span class="cert-badge active">✓ CERTIFIED</span>
+        </div>
+
+        <div class="cert-card fade-in" style="transition-delay: 0.16s">
+          <span class="cert-icon">⚡</span>
+          <div class="cert-name">Nintex Certified: Process Automation — Office 365</div>
+          <div class="cert-issuer">Nintex</div>
+          <span class="cert-badge active">✓ CERTIFIED</span>
+        </div>
+
+        <div class="cert-card fade-in" style="transition-delay: 0.20s">
+          <span class="cert-icon">📋</span>
+          <div class="cert-name">Nintex Certified: Process Automation — SharePoint</div>
+          <div class="cert-issuer">Nintex</div>
+          <span class="cert-badge active">✓ CERTIFIED</span>
+        </div>
+
+        <div class="cert-card fade-in" style="transition-delay: 0.24s">
+          <span class="cert-icon">🤖</span>
+          <div class="cert-name">Microsoft Generative AI &amp; Prompt Engineering</div>
+          <div class="cert-issuer">Microsoft</div>
+          <span class="cert-badge active">✓ CERTIFIED</span>
+        </div>
+
+        <div class="cert-card fade-in" style="transition-delay: 0.28s">
+          <span class="cert-icon">🧠</span>
+          <div class="cert-name">Claude 101 Certification</div>
+          <div class="cert-issuer">Anthropic Academy</div>
+          <span class="cert-badge active">✓ COMPLETED</span>
+        </div>
+
+        <div class="cert-card fade-in" style="transition-delay: 0.32s">
+          <span class="cert-icon">🔌</span>
+          <div class="cert-name">Microsoft Power Platform Fundamentals PL-900</div>
+          <div class="cert-issuer">Microsoft</div>
+          <span class="cert-badge progress">⟳ IN PROGRESS</span>
+        </div>
+
+        <div class="cert-card fade-in" style="transition-delay: 0.36s">
+          <span class="cert-icon">🏗️</span>
+          <div class="cert-name">Claude Certified Architect (CCA) — Foundations</div>
+          <div class="cert-issuer">Anthropic Academy · 301-Level</div>
+          <span class="cert-badge progress">⟳ IN PROGRESS</span>
+        </div>
+
+        <div class="cert-card fade-in" style="transition-delay: 0.40s">
+          <span class="cert-icon">📖</span>
+          <div class="cert-name">ITIL 4 Foundation</div>
+          <div class="cert-issuer">Axelos / PeopleCert</div>
+          <span class="cert-badge planned">→ PLANNED</span>
+        </div>
+
+        <div class="cert-card fade-in" style="transition-delay: 0.44s">
+          <span class="cert-icon">💳</span>
+          <div class="cert-name">PCI DSS v4.0</div>
+          <div class="cert-issuer">PCI Security Standards Council</div>
+          <span class="cert-badge planned">→ PLANNED</span>
+        </div>
+
+        <div class="cert-card fade-in" style="transition-delay: 0.48s">
+          <span class="cert-icon">🔗</span>
+          <div class="cert-name">Model Context Protocol (MCP) — Intro &amp; Advanced</div>
+          <div class="cert-issuer">Anthropic Academy</div>
+          <span class="cert-badge planned">→ PLANNED</span>
+        </div>
+
+      </div><!-- /.certs-grid -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       SELF-LEARNING PROJECTS
+  ══════════════════════════════════════════════════════ -->
+  <section id="projects">
+    <div class="section-wrap">
+      <div class="section-label">04 / Self-Learning Projects</div>
+      <h2>What I've <em>Built</em></h2>
+      <div class="projects-grid">
+
+        <div class="project-card fade-in">
+          <span class="project-icon">🚨</span>
+          <div class="project-name">Enterprise Incident Management System</div>
+          <div class="project-desc">
+            Built a full enterprise incident management system using Power Apps, SharePoint Online, and Power Automate — featuring SLA tracking, automated escalation flows, real-time monitoring dashboards, and visualisation through PowerBI.
+          </div>
+          <div class="project-tags">
+            <span class="project-tag">Power Apps</span>
+            <span class="project-tag">SharePoint Online</span>
+            <span class="project-tag">Power Automate</span>
+            <span class="project-tag">PowerBI</span>
+            <span class="project-tag">SLA Automation</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-in" style="transition-delay: 0.12s">
+          <span class="project-icon">🔐</span>
+          <div class="project-name">Identity &amp; Access Request Workflow</div>
+          <div class="project-desc">
+            Developed an enterprise-grade identity and access request workflow using the Power Platform — implementing multi-level approvals, comprehensive audit logging, and governance controls aligned to access management best practices.
+          </div>
+          <div class="project-tags">
+            <span class="project-tag">Power Platform</span>
+            <span class="project-tag">Multi-level Approvals</span>
+            <span class="project-tag">Audit Logging</span>
+            <span class="project-tag">IAM Governance</span>
+          </div>
+        </div>
+
+      </div><!-- /.projects-grid -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       EDUCATION
+  ══════════════════════════════════════════════════════ -->
+  <section id="education">
+    <div class="section-wrap">
+      <div class="section-label">05 / Education</div>
+      <h2>Academic <em>Background</em></h2>
+      <div class="edu-grid">
+
+        <div class="edu-card fade-in">
+          <div class="edu-degree">Master of Information Technology (Computer Networks)</div>
+          <div class="edu-school">La Trobe University · Melbourne, AU</div>
+          <div class="edu-dates">Jan 2017 — Jan 2020</div>
+          <div class="edu-detail">
+            <strong>Key Subjects:</strong> Advanced OOP &amp; Application Security<br><br>
+            <strong>Final Year Project:</strong> Conducted wireless network analysis across La Trobe's campus using specialised diagnostic software to identify, isolate, and resolve connectivity issues — optimising the university's network monitoring infrastructure.
+          </div>
+        </div>
+
+        <div class="edu-card fade-in" style="transition-delay: 0.12s">
+          <div class="edu-degree">Bachelor of Computer Engineering</div>
+          <div class="edu-school">Sir Syed University of Engineering &amp; Technology</div>
+          <div class="edu-dates">Jan 2012 — Jan 2015</div>
+          <div class="edu-detail">
+            <strong>Key Subjects:</strong> Computer Systems Fundamentals &amp; Network/Data Mechanisms<br><br>
+            <strong>Final Year Project:</strong> Designed an e-Health IoT device that collected BMP and heart rate sensor data, transmitting it to a SaaS application via an Arduino bridge — an early foray into connected health technology.
+          </div>
+        </div>
+
+      </div><!-- /.edu-grid -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       CAREER ROADMAP
+  ══════════════════════════════════════════════════════ -->
+  <section id="roadmap">
+    <div class="section-wrap">
+      <div class="section-label">06 / Vision</div>
+      <h2>Career <em>Roadmap</em></h2>
+      <div class="roadmap-timeline fade-in">
+
+        <div class="roadmap-item done">
+          <div class="roadmap-phase">PHASE 01 — NOW · 2025</div>
+          <div class="roadmap-title">Senior Application Support / Systems Analyst</div>
+          <div class="roadmap-desc">Deep technical ownership across enterprise SaaS platforms at Xplor Technologies. Building skills in SQL diagnostics, API inspection, cloud observability, and incident lifecycle management. Completing AI certifications: Claude 101 ✓ and CCA Foundations in progress.</div>
+        </div>
+
+        <div class="roadmap-item">
+          <div class="roadmap-phase">PHASE 02 — 1–3 YEARS</div>
+          <div class="roadmap-title">Platform Engineer / Technical Lead</div>
+          <div class="roadmap-desc">Transition into a platform or lead role — owning architectural decisions, mentoring junior engineers, and contributing to technology strategy. Target certifications: ITIL 4, PCI DSS v4.0, AWS/Azure advanced, and Anthropic CCA. Begin people leadership exposure.</div>
+        </div>
+
+        <div class="roadmap-item">
+          <div class="roadmap-phase">PHASE 03 — 3–6 YEARS</div>
+          <div class="roadmap-title">Engineering Manager / Head of Technology</div>
+          <div class="roadmap-desc">Lead engineering teams and own technology roadmaps. Build expertise in budget ownership, hiring strategy, vendor management, and aligning technology investment with business outcomes. Develop executive communication and board-level presence.</div>
+        </div>
+
+        <div class="roadmap-item future">
+          <div class="roadmap-phase">PHASE 04 — LONG TERM</div>
+          <div class="roadmap-title">Chief Technology Officer (CTO)</div>
+          <div class="roadmap-desc">Operate at the intersection of technology vision, business strategy, and people leadership. Champion AI-first transformation, build innovation culture, and position technology as a core strategic asset. This destination is being built deliberately — one phase at a time.</div>
+        </div>
+
+      </div><!-- /.roadmap-timeline -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════════════════════ -->
+  <section id="contact">
+    <div class="section-wrap">
+      <div class="section-label">07 / Contact</div>
+      <h2>Let's <em>Connect</em></h2>
+      <div class="contact-grid">
+
+        <div class="contact-info fade-in">
+          <h3>Open to the right opportunity.</h3>
+          <p>I'm actively seeking Senior Application Support, Application Analyst, or Platform Engineer roles in Melbourne where I can deepen technical ownership, work with modern tooling, and grow toward leadership.</p>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/ibtisam-ariz-31682a16/" target="_blank" class="contact-link">
+              <div class="contact-link-icon">💼</div>
+              linkedin.com/in/ibtisam-ariz-31682a16
+            </a>
+            <a href="mailto:ibtisamariz1@gmail.com" class="contact-link">
+              <div class="contact-link-icon">✉️</div>
+              ibtisamariz1@gmail.com
+            </a>
+            <a href="#" class="contact-link">
+              <div class="contact-link-icon">📍</div>
+              Melbourne, Victoria, Australia
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-cta fade-in" style="transition-delay: 0.15s">
+          <h4>Current Status</h4>
+          <div class="availability">
+            <div class="avail-dot"></div>
+            OPEN TO OPPORTUNITIES
+          </div>
+          <p>Whether you're hiring, collaborating on a project, or want to discuss enterprise platforms, AI architecture, or career strategy — reach out.</p>
+          <p>I respond within 48 hours and prefer conversations with context. Tell me about the role and the challenge you're solving.</p>
+          <a href="https://www.linkedin.com/in/ibtisam-ariz-31682a16/" target="_blank" class="btn btn-primary" style="margin-top: 10px">
+            Connect on LinkedIn →
+          </a>
+        </div>
+
+      </div><!-- /.contact-grid -->
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="footer-copy">© 2025 <span>Muhammad Ibtisam Ariz</span> · Melbourne, AU · Built with intention.</div>
+    <div class="footer-copy">MIA<span>.</span>dev</div>
+  </footer>
+
+  <!-- JavaScript (loaded at end of body for performance) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
